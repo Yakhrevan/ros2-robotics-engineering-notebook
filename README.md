@@ -539,3 +539,6 @@ I consider a topic understood when I can:
 - Read the relevant source code.
 - Read the relevant specification or research paper.
 - Modify the implementation safely.
+
+---
+*Maintained by **Yakhrevan Sriramkumar** (**LYRA Technologies**) • Brand System: [LYRA-Brand-System](https://github.com/Yakhrevan/LYRA-Brand-System)*
